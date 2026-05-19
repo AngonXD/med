@@ -1,0 +1,1352 @@
+[
+    {
+        "formula_name": "Paracetamol 500mg",
+        "brand_title": "Crocin",
+        "category": "Pain Relief",
+        "price_1mg": 17.18,
+        "price_apollo": 16.42,
+        "price_pharmeasy": 14.66,
+        "price_davaindia": 12.69
+    },
+    {
+        "formula_name": "Paracetamol 500mg",
+        "brand_title": "Calpol",
+        "category": "Pain Relief",
+        "price_1mg": 14.82,
+        "price_apollo": 14.99,
+        "price_pharmeasy": 16.48,
+        "price_davaindia": 10.76
+    },
+    {
+        "formula_name": "Paracetamol 500mg",
+        "brand_title": "Dolo",
+        "category": "Pain Relief",
+        "price_1mg": 14.56,
+        "price_apollo": 16.83,
+        "price_pharmeasy": 15.23,
+        "price_davaindia": 10.86
+    },
+    {
+        "formula_name": "Paracetamol 500mg",
+        "brand_title": "Pacimol",
+        "category": "Pain Relief",
+        "price_1mg": 15.9,
+        "price_apollo": 17.43,
+        "price_pharmeasy": 13.69,
+        "price_davaindia": 10.2
+    },
+    {
+        "formula_name": "Paracetamol 500mg",
+        "brand_title": "Tylenol",
+        "category": "Pain Relief",
+        "price_1mg": 15.04,
+        "price_apollo": 17.4,
+        "price_pharmeasy": 16.01,
+        "price_davaindia": 12.46
+    },
+    {
+        "formula_name": "Paracetamol 650mg",
+        "brand_title": "Dolo 650",
+        "category": "Pain Relief",
+        "price_1mg": 33.28,
+        "price_apollo": 31.03,
+        "price_pharmeasy": 29.67,
+        "price_davaindia": 24.72
+    },
+    {
+        "formula_name": "Paracetamol 650mg",
+        "brand_title": "Crocin 650",
+        "category": "Pain Relief",
+        "price_1mg": 30.95,
+        "price_apollo": 33.84,
+        "price_pharmeasy": 27.54,
+        "price_davaindia": 21.0
+    },
+    {
+        "formula_name": "Paracetamol 650mg",
+        "brand_title": "Calpol 650",
+        "category": "Pain Relief",
+        "price_1mg": 32.2,
+        "price_apollo": 33.15,
+        "price_pharmeasy": 29.36,
+        "price_davaindia": 21.19
+    },
+    {
+        "formula_name": "Paracetamol 650mg",
+        "brand_title": "P 650",
+        "category": "Pain Relief",
+        "price_1mg": 30.96,
+        "price_apollo": 35.53,
+        "price_pharmeasy": 28.05,
+        "price_davaindia": 24.04
+    },
+    {
+        "formula_name": "Paracetamol 650mg",
+        "brand_title": "Macfast 650",
+        "category": "Pain Relief",
+        "price_1mg": 30.17,
+        "price_apollo": 31.32,
+        "price_pharmeasy": 32.98,
+        "price_davaindia": 21.69
+    },
+    {
+        "formula_name": "Ibuprofen 400mg",
+        "brand_title": "Brufen 400",
+        "category": "Pain Relief",
+        "price_1mg": 20.13,
+        "price_apollo": 20.99,
+        "price_pharmeasy": 17.3,
+        "price_davaindia": 12.68
+    },
+    {
+        "formula_name": "Ibuprofen 400mg",
+        "brand_title": "Ibugesic 400",
+        "category": "Pain Relief",
+        "price_1mg": 20.05,
+        "price_apollo": 21.36,
+        "price_pharmeasy": 18.71,
+        "price_davaindia": 13.37
+    },
+    {
+        "formula_name": "Ibuprofen 400mg",
+        "brand_title": "Combiflam",
+        "category": "Pain Relief",
+        "price_1mg": 17.29,
+        "price_apollo": 19.21,
+        "price_pharmeasy": 16.93,
+        "price_davaindia": 11.24
+    },
+    {
+        "formula_name": "Ibuprofen 400mg",
+        "brand_title": "Flexon",
+        "category": "Pain Relief",
+        "price_1mg": 18.07,
+        "price_apollo": 17.72,
+        "price_pharmeasy": 17.13,
+        "price_davaindia": 12.24
+    },
+    {
+        "formula_name": "Ibuprofen 400mg",
+        "brand_title": "Advil",
+        "category": "Pain Relief",
+        "price_1mg": 17.23,
+        "price_apollo": 21.1,
+        "price_pharmeasy": 16.64,
+        "price_davaindia": 14.58
+    },
+    {
+        "formula_name": "Diclofenac 50mg",
+        "brand_title": "Voveran 50",
+        "category": "Pain Relief",
+        "price_1mg": 45.42,
+        "price_apollo": 44.56,
+        "price_pharmeasy": 47.71,
+        "price_davaindia": 31.99
+    },
+    {
+        "formula_name": "Diclofenac 50mg",
+        "brand_title": "Reactin 50",
+        "category": "Pain Relief",
+        "price_1mg": 47.41,
+        "price_apollo": 47.41,
+        "price_pharmeasy": 47.03,
+        "price_davaindia": 29.77
+    },
+    {
+        "formula_name": "Diclofenac 50mg",
+        "brand_title": "Dicloran 50",
+        "category": "Pain Relief",
+        "price_1mg": 43.97,
+        "price_apollo": 48.72,
+        "price_pharmeasy": 45.49,
+        "price_davaindia": 31.5
+    },
+    {
+        "formula_name": "Diclofenac 50mg",
+        "brand_title": "Nac 50",
+        "category": "Pain Relief",
+        "price_1mg": 42.77,
+        "price_apollo": 44.1,
+        "price_pharmeasy": 44.5,
+        "price_davaindia": 35.16
+    },
+    {
+        "formula_name": "Diclofenac 50mg",
+        "brand_title": "Defnac 50",
+        "category": "Pain Relief",
+        "price_1mg": 48.64,
+        "price_apollo": 53.57,
+        "price_pharmeasy": 44.73,
+        "price_davaindia": 29.02
+    },
+    {
+        "formula_name": "Aceclofenac 100mg",
+        "brand_title": "Zerodol",
+        "category": "Pain Relief",
+        "price_1mg": 58.05,
+        "price_apollo": 64.42,
+        "price_pharmeasy": 50.05,
+        "price_davaindia": 37.97
+    },
+    {
+        "formula_name": "Aceclofenac 100mg",
+        "brand_title": "Hifenac",
+        "category": "Pain Relief",
+        "price_1mg": 62.62,
+        "price_apollo": 59.68,
+        "price_pharmeasy": 55.58,
+        "price_davaindia": 40.13
+    },
+    {
+        "formula_name": "Aceclofenac 100mg",
+        "brand_title": "Aclo 100",
+        "category": "Pain Relief",
+        "price_1mg": 55.79,
+        "price_apollo": 65.41,
+        "price_pharmeasy": 53.89,
+        "price_davaindia": 39.79
+    },
+    {
+        "formula_name": "Aceclofenac 100mg",
+        "brand_title": "Afenac",
+        "category": "Pain Relief",
+        "price_1mg": 55.3,
+        "price_apollo": 64.88,
+        "price_pharmeasy": 50.09,
+        "price_davaindia": 46.35
+    },
+    {
+        "formula_name": "Aceclofenac 100mg",
+        "brand_title": "Dolokind",
+        "category": "Pain Relief",
+        "price_1mg": 57.74,
+        "price_apollo": 61.34,
+        "price_pharmeasy": 51.95,
+        "price_davaindia": 36.97
+    },
+    {
+        "formula_name": "Tramadol 50mg",
+        "brand_title": "Tramazac 50",
+        "category": "Pain Relief",
+        "price_1mg": 91.64,
+        "price_apollo": 98.51,
+        "price_pharmeasy": 88.98,
+        "price_davaindia": 68.49
+    },
+    {
+        "formula_name": "Tramadol 50mg",
+        "brand_title": "Contramal 50",
+        "category": "Pain Relief",
+        "price_1mg": 94.97,
+        "price_apollo": 93.69,
+        "price_pharmeasy": 78.78,
+        "price_davaindia": 51.6
+    },
+    {
+        "formula_name": "Tramadol 50mg",
+        "brand_title": "Ultram",
+        "category": "Pain Relief",
+        "price_1mg": 94.91,
+        "price_apollo": 86.55,
+        "price_pharmeasy": 86.8,
+        "price_davaindia": 51.16
+    },
+    {
+        "formula_name": "Tramadol 50mg",
+        "brand_title": "Supradol 50",
+        "category": "Pain Relief",
+        "price_1mg": 96.61,
+        "price_apollo": 100.06,
+        "price_pharmeasy": 77.07,
+        "price_davaindia": 56.56
+    },
+    {
+        "formula_name": "Tramadol 50mg",
+        "brand_title": "Domadol 50",
+        "category": "Pain Relief",
+        "price_1mg": 86.45,
+        "price_apollo": 101.85,
+        "price_pharmeasy": 90.3,
+        "price_davaindia": 63.22
+    },
+    {
+        "formula_name": "Amoxicillin 500mg",
+        "brand_title": "Mox 500",
+        "category": "Antibiotics",
+        "price_1mg": 96.34,
+        "price_apollo": 100.33,
+        "price_pharmeasy": 86.97,
+        "price_davaindia": 60.99
+    },
+    {
+        "formula_name": "Amoxicillin 500mg",
+        "brand_title": "Novamox 500",
+        "category": "Antibiotics",
+        "price_1mg": 80.94,
+        "price_apollo": 89.58,
+        "price_pharmeasy": 85.98,
+        "price_davaindia": 56.52
+    },
+    {
+        "formula_name": "Amoxicillin 500mg",
+        "brand_title": "Amoxil",
+        "category": "Antibiotics",
+        "price_1mg": 96.82,
+        "price_apollo": 83.76,
+        "price_pharmeasy": 79.9,
+        "price_davaindia": 63.2
+    },
+    {
+        "formula_name": "Amoxicillin 500mg",
+        "brand_title": "Wymox",
+        "category": "Antibiotics",
+        "price_1mg": 94.76,
+        "price_apollo": 92.33,
+        "price_pharmeasy": 85.55,
+        "price_davaindia": 69.0
+    },
+    {
+        "formula_name": "Amoxicillin 500mg",
+        "brand_title": "Trimox",
+        "category": "Antibiotics",
+        "price_1mg": 87.25,
+        "price_apollo": 98.83,
+        "price_pharmeasy": 91.44,
+        "price_davaindia": 64.56
+    },
+    {
+        "formula_name": "Azithromycin 500mg",
+        "brand_title": "Azee 500",
+        "category": "Antibiotics",
+        "price_1mg": 130.14,
+        "price_apollo": 132.68,
+        "price_pharmeasy": 126.45,
+        "price_davaindia": 96.29
+    },
+    {
+        "formula_name": "Azithromycin 500mg",
+        "brand_title": "Azithral 500",
+        "category": "Antibiotics",
+        "price_1mg": 117.41,
+        "price_apollo": 126.0,
+        "price_pharmeasy": 124.94,
+        "price_davaindia": 101.67
+    },
+    {
+        "formula_name": "Azithromycin 500mg",
+        "brand_title": "Zithromax",
+        "category": "Antibiotics",
+        "price_1mg": 130.17,
+        "price_apollo": 129.81,
+        "price_pharmeasy": 110.18,
+        "price_davaindia": 74.74
+    },
+    {
+        "formula_name": "Azithromycin 500mg",
+        "brand_title": "Zathrin",
+        "category": "Antibiotics",
+        "price_1mg": 121.48,
+        "price_apollo": 141.84,
+        "price_pharmeasy": 121.15,
+        "price_davaindia": 81.33
+    },
+    {
+        "formula_name": "Azithromycin 500mg",
+        "brand_title": "Azax 500",
+        "category": "Antibiotics",
+        "price_1mg": 136.13,
+        "price_apollo": 131.88,
+        "price_pharmeasy": 126.91,
+        "price_davaindia": 88.77
+    },
+    {
+        "formula_name": "Pantoprazole 40mg",
+        "brand_title": "Pan 40",
+        "category": "Antacids",
+        "price_1mg": 140.82,
+        "price_apollo": 147.28,
+        "price_pharmeasy": 134.19,
+        "price_davaindia": 115.44
+    },
+    {
+        "formula_name": "Pantoprazole 40mg",
+        "brand_title": "Pantocid 40",
+        "category": "Antacids",
+        "price_1mg": 134.04,
+        "price_apollo": 138.15,
+        "price_pharmeasy": 140.51,
+        "price_davaindia": 95.96
+    },
+    {
+        "formula_name": "Pantoprazole 40mg",
+        "brand_title": "Pantodac 40",
+        "category": "Antacids",
+        "price_1mg": 159.88,
+        "price_apollo": 158.08,
+        "price_pharmeasy": 149.45,
+        "price_davaindia": 86.07
+    },
+    {
+        "formula_name": "Pantoprazole 40mg",
+        "brand_title": "Protera 40",
+        "category": "Antacids",
+        "price_1mg": 141.56,
+        "price_apollo": 155.99,
+        "price_pharmeasy": 129.37,
+        "price_davaindia": 93.67
+    },
+    {
+        "formula_name": "Pantoprazole 40mg",
+        "brand_title": "Pentab 40",
+        "category": "Antacids",
+        "price_1mg": 148.83,
+        "price_apollo": 146.67,
+        "price_pharmeasy": 126.83,
+        "price_davaindia": 95.47
+    },
+    {
+        "formula_name": "Rabeprazole 20mg",
+        "brand_title": "Razo 20",
+        "category": "Antacids",
+        "price_1mg": 92.36,
+        "price_apollo": 110.55,
+        "price_pharmeasy": 96.11,
+        "price_davaindia": 72.02
+    },
+    {
+        "formula_name": "Rabeprazole 20mg",
+        "brand_title": "Veloz 20",
+        "category": "Antacids",
+        "price_1mg": 100.76,
+        "price_apollo": 112.38,
+        "price_pharmeasy": 86.66,
+        "price_davaindia": 75.49
+    },
+    {
+        "formula_name": "Rabeprazole 20mg",
+        "brand_title": "Rabium 20",
+        "category": "Antacids",
+        "price_1mg": 104.1,
+        "price_apollo": 103.24,
+        "price_pharmeasy": 90.99,
+        "price_davaindia": 71.87
+    },
+    {
+        "formula_name": "Rabeprazole 20mg",
+        "brand_title": "Cyra 20",
+        "category": "Antacids",
+        "price_1mg": 96.61,
+        "price_apollo": 100.0,
+        "price_pharmeasy": 95.34,
+        "price_davaindia": 63.98
+    },
+    {
+        "formula_name": "Rabeprazole 20mg",
+        "brand_title": "Rablet 20",
+        "category": "Antacids",
+        "price_1mg": 99.39,
+        "price_apollo": 106.45,
+        "price_pharmeasy": 100.94,
+        "price_davaindia": 68.88
+    },
+    {
+        "formula_name": "Omeprazole 20mg",
+        "brand_title": "Omez 20",
+        "category": "Antacids",
+        "price_1mg": 55.12,
+        "price_apollo": 54.34,
+        "price_pharmeasy": 54.96,
+        "price_davaindia": 36.61
+    },
+    {
+        "formula_name": "Omeprazole 20mg",
+        "brand_title": "Ocid 20",
+        "category": "Antacids",
+        "price_1mg": 61.54,
+        "price_apollo": 56.41,
+        "price_pharmeasy": 58.71,
+        "price_davaindia": 39.9
+    },
+    {
+        "formula_name": "Omeprazole 20mg",
+        "brand_title": "Omee",
+        "category": "Antacids",
+        "price_1mg": 58.56,
+        "price_apollo": 54.0,
+        "price_pharmeasy": 54.1,
+        "price_davaindia": 36.44
+    },
+    {
+        "formula_name": "Omeprazole 20mg",
+        "brand_title": "Omesec",
+        "category": "Antacids",
+        "price_1mg": 52.94,
+        "price_apollo": 63.28,
+        "price_pharmeasy": 59.69,
+        "price_davaindia": 39.65
+    },
+    {
+        "formula_name": "Omeprazole 20mg",
+        "brand_title": "Prilosec",
+        "category": "Antacids",
+        "price_1mg": 58.55,
+        "price_apollo": 59.33,
+        "price_pharmeasy": 55.92,
+        "price_davaindia": 43.14
+    },
+    {
+        "formula_name": "Cetirizine 10mg",
+        "brand_title": "Cetzine",
+        "category": "Allergy",
+        "price_1mg": 17.26,
+        "price_apollo": 18.66,
+        "price_pharmeasy": 16.52,
+        "price_davaindia": 13.48
+    },
+    {
+        "formula_name": "Cetirizine 10mg",
+        "brand_title": "Okacet",
+        "category": "Allergy",
+        "price_1mg": 20.11,
+        "price_apollo": 18.78,
+        "price_pharmeasy": 19.21,
+        "price_davaindia": 10.94
+    },
+    {
+        "formula_name": "Cetirizine 10mg",
+        "brand_title": "Alerid",
+        "category": "Allergy",
+        "price_1mg": 18.79,
+        "price_apollo": 20.36,
+        "price_pharmeasy": 18.95,
+        "price_davaindia": 12.01
+    },
+    {
+        "formula_name": "Cetirizine 10mg",
+        "brand_title": "Zyrtec",
+        "category": "Allergy",
+        "price_1mg": 18.83,
+        "price_apollo": 19.35,
+        "price_pharmeasy": 16.7,
+        "price_davaindia": 11.79
+    },
+    {
+        "formula_name": "Cetirizine 10mg",
+        "brand_title": "Cetcip",
+        "category": "Allergy",
+        "price_1mg": 18.25,
+        "price_apollo": 20.24,
+        "price_pharmeasy": 17.9,
+        "price_davaindia": 10.86
+    },
+    {
+        "formula_name": "Levocetirizine 5mg",
+        "brand_title": "1-AL",
+        "category": "Allergy",
+        "price_1mg": 51.5,
+        "price_apollo": 53.87,
+        "price_pharmeasy": 46.11,
+        "price_davaindia": 31.68
+    },
+    {
+        "formula_name": "Levocetirizine 5mg",
+        "brand_title": "Levocet",
+        "category": "Allergy",
+        "price_1mg": 49.67,
+        "price_apollo": 47.52,
+        "price_pharmeasy": 44.91,
+        "price_davaindia": 31.37
+    },
+    {
+        "formula_name": "Levocetirizine 5mg",
+        "brand_title": "L-Cetzine",
+        "category": "Allergy",
+        "price_1mg": 45.7,
+        "price_apollo": 46.95,
+        "price_pharmeasy": 44.8,
+        "price_davaindia": 35.4
+    },
+    {
+        "formula_name": "Levocetirizine 5mg",
+        "brand_title": "Xyzal",
+        "category": "Allergy",
+        "price_1mg": 47.39,
+        "price_apollo": 51.34,
+        "price_pharmeasy": 43.0,
+        "price_davaindia": 33.99
+    },
+    {
+        "formula_name": "Levocetirizine 5mg",
+        "brand_title": "Teczine",
+        "category": "Allergy",
+        "price_1mg": 44.32,
+        "price_apollo": 45.26,
+        "price_pharmeasy": 46.44,
+        "price_davaindia": 36.66
+    },
+    {
+        "formula_name": "Metformin 500mg",
+        "brand_title": "Glycomet 500",
+        "category": "Diabetes",
+        "price_1mg": 26.75,
+        "price_apollo": 25.03,
+        "price_pharmeasy": 25.37,
+        "price_davaindia": 20.71
+    },
+    {
+        "formula_name": "Metformin 500mg",
+        "brand_title": "Gluconorm 500",
+        "category": "Diabetes",
+        "price_1mg": 28.52,
+        "price_apollo": 27.86,
+        "price_pharmeasy": 24.87,
+        "price_davaindia": 18.45
+    },
+    {
+        "formula_name": "Metformin 500mg",
+        "brand_title": "Riomet",
+        "category": "Diabetes",
+        "price_1mg": 26.13,
+        "price_apollo": 24.66,
+        "price_pharmeasy": 24.16,
+        "price_davaindia": 19.23
+    },
+    {
+        "formula_name": "Metformin 500mg",
+        "brand_title": "Okamet",
+        "category": "Diabetes",
+        "price_1mg": 24.17,
+        "price_apollo": 25.11,
+        "price_pharmeasy": 27.05,
+        "price_davaindia": 20.74
+    },
+    {
+        "formula_name": "Metformin 500mg",
+        "brand_title": "Metmac",
+        "category": "Diabetes",
+        "price_1mg": 25.6,
+        "price_apollo": 27.88,
+        "price_pharmeasy": 24.93,
+        "price_davaindia": 19.86
+    },
+    {
+        "formula_name": "Metformin 1000mg",
+        "brand_title": "Glycomet 1000",
+        "category": "Diabetes",
+        "price_1mg": 45.7,
+        "price_apollo": 46.24,
+        "price_pharmeasy": 37.66,
+        "price_davaindia": 32.18
+    },
+    {
+        "formula_name": "Metformin 1000mg",
+        "brand_title": "Gluconorm 1000",
+        "category": "Diabetes",
+        "price_1mg": 38.63,
+        "price_apollo": 41.44,
+        "price_pharmeasy": 43.49,
+        "price_davaindia": 33.82
+    },
+    {
+        "formula_name": "Metformin 1000mg",
+        "brand_title": "Zomet 1000",
+        "category": "Diabetes",
+        "price_1mg": 45.72,
+        "price_apollo": 46.49,
+        "price_pharmeasy": 36.3,
+        "price_davaindia": 30.6
+    },
+    {
+        "formula_name": "Metformin 1000mg",
+        "brand_title": "Cetapin",
+        "category": "Diabetes",
+        "price_1mg": 44.93,
+        "price_apollo": 39.59,
+        "price_pharmeasy": 41.52,
+        "price_davaindia": 31.71
+    },
+    {
+        "formula_name": "Metformin 1000mg",
+        "brand_title": "Metgem",
+        "category": "Diabetes",
+        "price_1mg": 40.09,
+        "price_apollo": 42.34,
+        "price_pharmeasy": 41.5,
+        "price_davaindia": 29.37
+    },
+    {
+        "formula_name": "Glimepiride 1mg",
+        "brand_title": "Amaryl 1m",
+        "category": "Diabetes",
+        "price_1mg": 38.98,
+        "price_apollo": 37.73,
+        "price_pharmeasy": 37.32,
+        "price_davaindia": 25.44
+    },
+    {
+        "formula_name": "Glimepiride 1mg",
+        "brand_title": "Glimy 1",
+        "category": "Diabetes",
+        "price_1mg": 38.04,
+        "price_apollo": 40.75,
+        "price_pharmeasy": 31.66,
+        "price_davaindia": 29.47
+    },
+    {
+        "formula_name": "Glimepiride 1mg",
+        "brand_title": "Zoryl 1",
+        "category": "Diabetes",
+        "price_1mg": 40.03,
+        "price_apollo": 37.26,
+        "price_pharmeasy": 32.94,
+        "price_davaindia": 26.6
+    },
+    {
+        "formula_name": "Glimepiride 1mg",
+        "brand_title": "Euglim 1",
+        "category": "Diabetes",
+        "price_1mg": 39.44,
+        "price_apollo": 40.39,
+        "price_pharmeasy": 34.68,
+        "price_davaindia": 26.9
+    },
+    {
+        "formula_name": "Glimepiride 1mg",
+        "brand_title": "Iglim 1",
+        "category": "Diabetes",
+        "price_1mg": 39.54,
+        "price_apollo": 37.17,
+        "price_pharmeasy": 34.55,
+        "price_davaindia": 29.42
+    },
+    {
+        "formula_name": "Glimepiride 2mg",
+        "brand_title": "Amaryl 2m",
+        "category": "Diabetes",
+        "price_1mg": 62.35,
+        "price_apollo": 57.1,
+        "price_pharmeasy": 51.07,
+        "price_davaindia": 38.59
+    },
+    {
+        "formula_name": "Glimepiride 2mg",
+        "brand_title": "Glimy 2",
+        "category": "Diabetes",
+        "price_1mg": 56.23,
+        "price_apollo": 65.42,
+        "price_pharmeasy": 57.95,
+        "price_davaindia": 36.66
+    },
+    {
+        "formula_name": "Glimepiride 2mg",
+        "brand_title": "Zoryl 2",
+        "category": "Diabetes",
+        "price_1mg": 55.24,
+        "price_apollo": 65.32,
+        "price_pharmeasy": 56.2,
+        "price_davaindia": 44.72
+    },
+    {
+        "formula_name": "Glimepiride 2mg",
+        "brand_title": "Euglim 2",
+        "category": "Diabetes",
+        "price_1mg": 55.21,
+        "price_apollo": 61.97,
+        "price_pharmeasy": 54.1,
+        "price_davaindia": 41.72
+    },
+    {
+        "formula_name": "Glimepiride 2mg",
+        "brand_title": "Iglim 2",
+        "category": "Diabetes",
+        "price_1mg": 55.45,
+        "price_apollo": 54.81,
+        "price_pharmeasy": 54.51,
+        "price_davaindia": 41.44
+    },
+    {
+        "formula_name": "Telmisartan 40mg",
+        "brand_title": "Telma 40",
+        "category": "Cardiac",
+        "price_1mg": 83.33,
+        "price_apollo": 85.58,
+        "price_pharmeasy": 78.29,
+        "price_davaindia": 61.32
+    },
+    {
+        "formula_name": "Telmisartan 40mg",
+        "brand_title": "Tazloc 40",
+        "category": "Cardiac",
+        "price_1mg": 76.09,
+        "price_apollo": 76.53,
+        "price_pharmeasy": 79.5,
+        "price_davaindia": 52.06
+    },
+    {
+        "formula_name": "Telmisartan 40mg",
+        "brand_title": "Telmikind 40",
+        "category": "Cardiac",
+        "price_1mg": 82.04,
+        "price_apollo": 85.58,
+        "price_pharmeasy": 75.85,
+        "price_davaindia": 51.72
+    },
+    {
+        "formula_name": "Telmisartan 40mg",
+        "brand_title": "Sartel 40",
+        "category": "Cardiac",
+        "price_1mg": 80.46,
+        "price_apollo": 83.04,
+        "price_pharmeasy": 74.39,
+        "price_davaindia": 59.46
+    },
+    {
+        "formula_name": "Telmisartan 40mg",
+        "brand_title": "Telvas 40",
+        "category": "Cardiac",
+        "price_1mg": 77.25,
+        "price_apollo": 74.33,
+        "price_pharmeasy": 70.35,
+        "price_davaindia": 61.47
+    },
+    {
+        "formula_name": "Telmisartan 80mg",
+        "brand_title": "Telma 80",
+        "category": "Cardiac",
+        "price_1mg": 134.78,
+        "price_apollo": 149.55,
+        "price_pharmeasy": 126.61,
+        "price_davaindia": 99.21
+    },
+    {
+        "formula_name": "Telmisartan 80mg",
+        "brand_title": "Tazloc 80",
+        "category": "Cardiac",
+        "price_1mg": 130.07,
+        "price_apollo": 134.0,
+        "price_pharmeasy": 123.87,
+        "price_davaindia": 98.11
+    },
+    {
+        "formula_name": "Telmisartan 80mg",
+        "brand_title": "Telmikind 80",
+        "category": "Cardiac",
+        "price_1mg": 123.71,
+        "price_apollo": 134.75,
+        "price_pharmeasy": 133.9,
+        "price_davaindia": 92.8
+    },
+    {
+        "formula_name": "Telmisartan 80mg",
+        "brand_title": "Sartel 80",
+        "category": "Cardiac",
+        "price_1mg": 142.51,
+        "price_apollo": 128.0,
+        "price_pharmeasy": 136.82,
+        "price_davaindia": 79.46
+    },
+    {
+        "formula_name": "Telmisartan 80mg",
+        "brand_title": "Telvas 80",
+        "category": "Cardiac",
+        "price_1mg": 133.31,
+        "price_apollo": 151.74,
+        "price_pharmeasy": 132.98,
+        "price_davaindia": 80.55
+    },
+    {
+        "formula_name": "Amlodipine 5mg",
+        "brand_title": "Amlokind 5",
+        "category": "Cardiac",
+        "price_1mg": 20.62,
+        "price_apollo": 20.93,
+        "price_pharmeasy": 21.48,
+        "price_davaindia": 14.19
+    },
+    {
+        "formula_name": "Amlodipine 5mg",
+        "brand_title": "Amlong 5",
+        "category": "Cardiac",
+        "price_1mg": 19.16,
+        "price_apollo": 20.41,
+        "price_pharmeasy": 19.64,
+        "price_davaindia": 12.92
+    },
+    {
+        "formula_name": "Amlodipine 5mg",
+        "brand_title": "Amlovas 5",
+        "category": "Cardiac",
+        "price_1mg": 21.86,
+        "price_apollo": 22.77,
+        "price_pharmeasy": 20.46,
+        "price_davaindia": 16.1
+    },
+    {
+        "formula_name": "Amlodipine 5mg",
+        "brand_title": "Stamlo 5",
+        "category": "Cardiac",
+        "price_1mg": 19.19,
+        "price_apollo": 21.03,
+        "price_pharmeasy": 20.97,
+        "price_davaindia": 14.12
+    },
+    {
+        "formula_name": "Amlodipine 5mg",
+        "brand_title": "Amdepin 5",
+        "category": "Cardiac",
+        "price_1mg": 21.49,
+        "price_apollo": 20.11,
+        "price_pharmeasy": 19.58,
+        "price_davaindia": 12.16
+    },
+    {
+        "formula_name": "Atorvastatin 10mg",
+        "brand_title": "Atorva 10",
+        "category": "Cardiac",
+        "price_1mg": 60.23,
+        "price_apollo": 69.21,
+        "price_pharmeasy": 56.37,
+        "price_davaindia": 46.28
+    },
+    {
+        "formula_name": "Atorvastatin 10mg",
+        "brand_title": "Lipikind 10",
+        "category": "Cardiac",
+        "price_1mg": 66.15,
+        "price_apollo": 67.64,
+        "price_pharmeasy": 62.02,
+        "price_davaindia": 49.53
+    },
+    {
+        "formula_name": "Atorvastatin 10mg",
+        "brand_title": "Lipitor 10",
+        "category": "Cardiac",
+        "price_1mg": 58.27,
+        "price_apollo": 60.59,
+        "price_pharmeasy": 62.34,
+        "price_davaindia": 43.24
+    },
+    {
+        "formula_name": "Atorvastatin 10mg",
+        "brand_title": "Storvas 10",
+        "category": "Cardiac",
+        "price_1mg": 59.49,
+        "price_apollo": 67.71,
+        "price_pharmeasy": 61.38,
+        "price_davaindia": 36.5
+    },
+    {
+        "formula_name": "Atorvastatin 10mg",
+        "brand_title": "Astin 10",
+        "category": "Cardiac",
+        "price_1mg": 64.57,
+        "price_apollo": 61.71,
+        "price_pharmeasy": 65.86,
+        "price_davaindia": 40.17
+    },
+    {
+        "formula_name": "Atorvastatin 20mg",
+        "brand_title": "Atorva 20",
+        "category": "Cardiac",
+        "price_1mg": 113.91,
+        "price_apollo": 130.0,
+        "price_pharmeasy": 99.9,
+        "price_davaindia": 87.72
+    },
+    {
+        "formula_name": "Atorvastatin 20mg",
+        "brand_title": "Lipikind 20",
+        "category": "Cardiac",
+        "price_1mg": 120.94,
+        "price_apollo": 125.51,
+        "price_pharmeasy": 117.72,
+        "price_davaindia": 73.73
+    },
+    {
+        "formula_name": "Atorvastatin 20mg",
+        "brand_title": "Lipitor 20",
+        "category": "Cardiac",
+        "price_1mg": 108.77,
+        "price_apollo": 110.37,
+        "price_pharmeasy": 118.45,
+        "price_davaindia": 67.47
+    },
+    {
+        "formula_name": "Atorvastatin 20mg",
+        "brand_title": "Storvas 20",
+        "category": "Cardiac",
+        "price_1mg": 115.4,
+        "price_apollo": 131.76,
+        "price_pharmeasy": 111.44,
+        "price_davaindia": 66.96
+    },
+    {
+        "formula_name": "Atorvastatin 20mg",
+        "brand_title": "Astin 20",
+        "category": "Cardiac",
+        "price_1mg": 110.9,
+        "price_apollo": 128.61,
+        "price_pharmeasy": 111.52,
+        "price_davaindia": 85.53
+    },
+    {
+        "formula_name": "Rosuvastatin 10mg",
+        "brand_title": "Rozavel 10",
+        "category": "Cardiac",
+        "price_1mg": 140.36,
+        "price_apollo": 168.54,
+        "price_pharmeasy": 148.3,
+        "price_davaindia": 100.0
+    },
+    {
+        "formula_name": "Rosuvastatin 10mg",
+        "brand_title": "Rosuvas 10",
+        "category": "Cardiac",
+        "price_1mg": 137.88,
+        "price_apollo": 159.68,
+        "price_pharmeasy": 144.38,
+        "price_davaindia": 102.1
+    },
+    {
+        "formula_name": "Rosuvastatin 10mg",
+        "brand_title": "Creastor 10",
+        "category": "Cardiac",
+        "price_1mg": 160.48,
+        "price_apollo": 145.21,
+        "price_pharmeasy": 147.25,
+        "price_davaindia": 97.14
+    },
+    {
+        "formula_name": "Rosuvastatin 10mg",
+        "brand_title": "Novastat 10",
+        "category": "Cardiac",
+        "price_1mg": 141.51,
+        "price_apollo": 171.76,
+        "price_pharmeasy": 136.65,
+        "price_davaindia": 94.51
+    },
+    {
+        "formula_name": "Rosuvastatin 10mg",
+        "brand_title": "Zyrova 10",
+        "category": "Cardiac",
+        "price_1mg": 160.24,
+        "price_apollo": 145.43,
+        "price_pharmeasy": 156.68,
+        "price_davaindia": 107.28
+    },
+    {
+        "formula_name": "Aspirin 75mg",
+        "brand_title": "Ecosprin 75",
+        "category": "Cardiac",
+        "price_1mg": 5.56,
+        "price_apollo": 5.62,
+        "price_pharmeasy": 4.55,
+        "price_davaindia": 3.28
+    },
+    {
+        "formula_name": "Aspirin 75mg",
+        "brand_title": "Disprin 75",
+        "category": "Cardiac",
+        "price_1mg": 4.81,
+        "price_apollo": 5.06,
+        "price_pharmeasy": 4.86,
+        "price_davaindia": 3.12
+    },
+    {
+        "formula_name": "Aspirin 75mg",
+        "brand_title": "Asprin 75",
+        "category": "Cardiac",
+        "price_1mg": 5.07,
+        "price_apollo": 5.86,
+        "price_pharmeasy": 5.41,
+        "price_davaindia": 4.23
+    },
+    {
+        "formula_name": "Aspirin 75mg",
+        "brand_title": "Delisprin 75",
+        "category": "Cardiac",
+        "price_1mg": 5.37,
+        "price_apollo": 5.29,
+        "price_pharmeasy": 5.03,
+        "price_davaindia": 4.23
+    },
+    {
+        "formula_name": "Aspirin 75mg",
+        "brand_title": "Loprin 75",
+        "category": "Cardiac",
+        "price_1mg": 5.59,
+        "price_apollo": 5.83,
+        "price_pharmeasy": 5.46,
+        "price_davaindia": 3.51
+    },
+    {
+        "formula_name": "Aspirin 150mg",
+        "brand_title": "Ecosprin 150",
+        "category": "Cardiac",
+        "price_1mg": 7.65,
+        "price_apollo": 9.54,
+        "price_pharmeasy": 8.02,
+        "price_davaindia": 5.48
+    },
+    {
+        "formula_name": "Aspirin 150mg",
+        "brand_title": "Disprin 150",
+        "category": "Cardiac",
+        "price_1mg": 8.12,
+        "price_apollo": 9.13,
+        "price_pharmeasy": 7.47,
+        "price_davaindia": 6.18
+    },
+    {
+        "formula_name": "Aspirin 150mg",
+        "brand_title": "Asprin 150",
+        "category": "Cardiac",
+        "price_1mg": 8.73,
+        "price_apollo": 9.57,
+        "price_pharmeasy": 8.48,
+        "price_davaindia": 6.73
+    },
+    {
+        "formula_name": "Aspirin 150mg",
+        "brand_title": "Delisprin 150",
+        "category": "Cardiac",
+        "price_1mg": 8.93,
+        "price_apollo": 9.54,
+        "price_pharmeasy": 7.88,
+        "price_davaindia": 5.01
+    },
+    {
+        "formula_name": "Aspirin 150mg",
+        "brand_title": "Loprin 150",
+        "category": "Cardiac",
+        "price_1mg": 8.79,
+        "price_apollo": 8.24,
+        "price_pharmeasy": 8.03,
+        "price_davaindia": 6.75
+    },
+    {
+        "formula_name": "Clopidogrel 75mg",
+        "brand_title": "Clavix 75",
+        "category": "Cardiac",
+        "price_1mg": 88.77,
+        "price_apollo": 104.23,
+        "price_pharmeasy": 94.56,
+        "price_davaindia": 61.91
+    },
+    {
+        "formula_name": "Clopidogrel 75mg",
+        "brand_title": "Plavix 75",
+        "category": "Cardiac",
+        "price_1mg": 94.99,
+        "price_apollo": 107.85,
+        "price_pharmeasy": 85.36,
+        "price_davaindia": 61.36
+    },
+    {
+        "formula_name": "Clopidogrel 75mg",
+        "brand_title": "Deplatt 75",
+        "category": "Cardiac",
+        "price_1mg": 93.4,
+        "price_apollo": 103.54,
+        "price_pharmeasy": 96.99,
+        "price_davaindia": 64.54
+    },
+    {
+        "formula_name": "Clopidogrel 75mg",
+        "brand_title": "Clopilet 75",
+        "category": "Cardiac",
+        "price_1mg": 101.77,
+        "price_apollo": 91.13,
+        "price_pharmeasy": 95.77,
+        "price_davaindia": 68.85
+    },
+    {
+        "formula_name": "Clopidogrel 75mg",
+        "brand_title": "Stromix 75",
+        "category": "Cardiac",
+        "price_1mg": 99.2,
+        "price_apollo": 100.66,
+        "price_pharmeasy": 89.22,
+        "price_davaindia": 55.01
+    },
+    {
+        "formula_name": "Vitamin C 500mg",
+        "brand_title": "Limcee",
+        "category": "Vitamins",
+        "price_1mg": 21.93,
+        "price_apollo": 25.63,
+        "price_pharmeasy": 20.09,
+        "price_davaindia": 17.48
+    },
+    {
+        "formula_name": "Vitamin C 500mg",
+        "brand_title": "Celin",
+        "category": "Vitamins",
+        "price_1mg": 24.13,
+        "price_apollo": 24.42,
+        "price_pharmeasy": 23.48,
+        "price_davaindia": 18.34
+    },
+    {
+        "formula_name": "Vitamin C 500mg",
+        "brand_title": "Chewcee",
+        "category": "Vitamins",
+        "price_1mg": 24.35,
+        "price_apollo": 24.31,
+        "price_pharmeasy": 20.92,
+        "price_davaindia": 18.65
+    },
+    {
+        "formula_name": "Vitamin C 500mg",
+        "brand_title": "Sukcee",
+        "category": "Vitamins",
+        "price_1mg": 23.37,
+        "price_apollo": 24.65,
+        "price_pharmeasy": 22.95,
+        "price_davaindia": 15.24
+    },
+    {
+        "formula_name": "Vitamin C 500mg",
+        "brand_title": "Ascorbex",
+        "category": "Vitamins",
+        "price_1mg": 25.29,
+        "price_apollo": 25.09,
+        "price_pharmeasy": 22.02,
+        "price_davaindia": 16.62
+    },
+    {
+        "formula_name": "Vitamin D3 60000 IU",
+        "brand_title": "Uprise-D3",
+        "category": "Vitamins",
+        "price_1mg": 284.34,
+        "price_apollo": 288.93,
+        "price_pharmeasy": 250.75,
+        "price_davaindia": 185.93
+    },
+    {
+        "formula_name": "Vitamin D3 60000 IU",
+        "brand_title": "Calcirol",
+        "category": "Vitamins",
+        "price_1mg": 245.95,
+        "price_apollo": 276.29,
+        "price_pharmeasy": 228.54,
+        "price_davaindia": 159.2
+    },
+    {
+        "formula_name": "Vitamin D3 60000 IU",
+        "brand_title": "D3 Must",
+        "category": "Vitamins",
+        "price_1mg": 267.71,
+        "price_apollo": 261.6,
+        "price_pharmeasy": 247.79,
+        "price_davaindia": 206.65
+    },
+    {
+        "formula_name": "Vitamin D3 60000 IU",
+        "brand_title": "Lumia 60k",
+        "category": "Vitamins",
+        "price_1mg": 243.82,
+        "price_apollo": 272.84,
+        "price_pharmeasy": 253.06,
+        "price_davaindia": 180.04
+    },
+    {
+        "formula_name": "Vitamin D3 60000 IU",
+        "brand_title": "Arachitol",
+        "category": "Vitamins",
+        "price_1mg": 281.62,
+        "price_apollo": 249.3,
+        "price_pharmeasy": 272.83,
+        "price_davaindia": 166.57
+    },
+    {
+        "formula_name": "Calcium 500mg + Vitamin D3 250 IU",
+        "brand_title": "Shelcal 500",
+        "category": "Vitamins",
+        "price_1mg": 119.61,
+        "price_apollo": 135.0,
+        "price_pharmeasy": 110.34,
+        "price_davaindia": 96.37
+    },
+    {
+        "formula_name": "Calcium 500mg + Vitamin D3 250 IU",
+        "brand_title": "Gemcal",
+        "category": "Vitamins",
+        "price_1mg": 112.27,
+        "price_apollo": 137.27,
+        "price_pharmeasy": 104.73,
+        "price_davaindia": 80.45
+    },
+    {
+        "formula_name": "Calcium 500mg + Vitamin D3 250 IU",
+        "brand_title": "Osteocem",
+        "category": "Vitamins",
+        "price_1mg": 117.23,
+        "price_apollo": 131.18,
+        "price_pharmeasy": 104.14,
+        "price_davaindia": 71.45
+    },
+    {
+        "formula_name": "Calcium 500mg + Vitamin D3 250 IU",
+        "brand_title": "Cipcal",
+        "category": "Vitamins",
+        "price_1mg": 113.48,
+        "price_apollo": 117.32,
+        "price_pharmeasy": 124.71,
+        "price_davaindia": 96.98
+    },
+    {
+        "formula_name": "Calcium 500mg + Vitamin D3 250 IU",
+        "brand_title": "Calcimax",
+        "category": "Vitamins",
+        "price_1mg": 113.24,
+        "price_apollo": 115.68,
+        "price_pharmeasy": 117.01,
+        "price_davaindia": 73.59
+    },
+    {
+        "formula_name": "Multivitamin",
+        "brand_title": "Zincovit",
+        "category": "Vitamins",
+        "price_1mg": 113.19,
+        "price_apollo": 123.96,
+        "price_pharmeasy": 100.0,
+        "price_davaindia": 80.72
+    },
+    {
+        "formula_name": "Multivitamin",
+        "brand_title": "Supradyn",
+        "category": "Vitamins",
+        "price_1mg": 111.23,
+        "price_apollo": 119.86,
+        "price_pharmeasy": 94.81,
+        "price_davaindia": 65.77
+    },
+    {
+        "formula_name": "Multivitamin",
+        "brand_title": "A to Z NS",
+        "category": "Vitamins",
+        "price_1mg": 112.9,
+        "price_apollo": 112.04,
+        "price_pharmeasy": 101.28,
+        "price_davaindia": 77.44
+    },
+    {
+        "formula_name": "Multivitamin",
+        "brand_title": "Becosules",
+        "category": "Vitamins",
+        "price_1mg": 108.98,
+        "price_apollo": 104.88,
+        "price_pharmeasy": 98.08,
+        "price_davaindia": 85.81
+    },
+    {
+        "formula_name": "Multivitamin",
+        "brand_title": "Maxirich",
+        "category": "Vitamins",
+        "price_1mg": 108.07,
+        "price_apollo": 109.07,
+        "price_pharmeasy": 109.42,
+        "price_davaindia": 83.32
+    }
+]

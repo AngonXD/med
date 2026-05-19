@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBay - Pharmacy Portal</title>
+    <style>
+        :root {
+            --primary: #8b5cf6;
+            --primary-hover: #7c3aed;
+            --bg-color: #f5f3ff;
+            --text-color: #4c1d95;
+            --card-bg: #ffffff;
+            --border-color: #ede9fe;
+            --cheapest-bg: #dcfce7;
+            --cheapest-text: #166534;
+            --tag-bg: #e0e7ff;
+            --tag-text: #3730a3;
+        }
+
+        /* Dark Mode */
+        body.dark-mode {
+            --primary: #a78bfa;
+            --primary-hover: #8b5cf6;
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --card-bg: #1e293b;
+            --border-color: #334155;
+            --cheapest-bg: #064e3b;
+            --cheapest-text: #34d399;
+            --tag-bg: #312e81;
+            --tag-text: #a5b4fc;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            transition: background-color 0.3s, color 0.3s;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px -1px rgba(139, 92, 246, 0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+        nav a, nav button {
+            color: white;
+            text-decoration: none;
+            margin-left: 1rem;
+            font-weight: 500;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        nav a:hover, nav button:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .search-section {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+        .search-section h2 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+        .search-form {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        input[type="text"], textarea, input[type="number"] {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            background-color: var(--card-bg);
+            color: var(--text-color);
+            box-sizing: border-box;
+        }
+        input[type="text"]:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+        }
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.2s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        .btn:hover {
+            background-color: var(--primary-hover);
+        }
+        .btn-buy {
+            padding: 0.4rem 0.75rem;
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+            width: 100%;
+        }
+
+        /* Category Tags */
+        .category-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .cat-tag {
+            background: var(--tag-bg);
+            color: var(--tag-text);
+            padding: 0.4rem 0.8rem;
+            border-radius: 2rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            border: none;
+            transition: transform 0.1s, opacity 0.2s;
+        }
+        .cat-tag:hover {
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+        .medicine-card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+        .medicine-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.15);
+        }
+        .medicine-card h3 {
+            margin: 0 0 0.5rem 0;
+            color: var(--primary);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cat-badge {
+            font-size: 0.7rem;
+            background: var(--tag-bg);
+            color: var(--tag-text);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: normal;
+        }
+        .medicine-card p {
+            margin: 0.25rem 0;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+        body.dark-mode .medicine-card p { color: #94a3b8; }
+        
+        /* Price Comparison Styles */
+        .price-comparison {
+            margin-top: 1rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+            flex-grow: 1;
+        }
+        .price-badge {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.5rem;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            font-size: 0.9rem;
+            color: #475569;
+        }
+        body.dark-mode .price-badge { background: #0f172a; border-color: #334155; color: #cbd5e1;}
+        
+        .price-badge.cheapest {
+            background-color: var(--cheapest-bg);
+            border-color: #86efac;
+            color: var(--cheapest-text);
+        }
+        body.dark-mode .price-badge.cheapest { border-color: #059669; }
+        
+        .platform-name {
+            font-weight: 600;
+            font-size: 0.8rem;
+            margin-bottom: 0.2rem;
+        }
+        .price-val {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        
+        /* Modal Styles */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+        .modal {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 400px;
+            position: relative;
+        }
+        .modal h2 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+        .close-btn {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #888;
+        }
+        .fab {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: var(--primary);
+            color: white;
+            width: 3.5rem;
+            height: 3.5rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+            cursor: pointer;
+            border: none;
+            transition: transform 0.2s;
+        }
+        .fab:hover {
+            transform: scale(1.1);
+        }
+        .flash {
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 0.5rem;
+            background: #dcfce7;
+            color: #166534;
+        }
+        .flash.error { background: #fee2e2; color: #991b1b; }
+        body.dark-mode .flash.success { background: #064e3b; color: #34d399; }
+        body.dark-mode .flash.error { background: #7f1d1d; color: #f87171; }
+
+        /* Footer */
+        .footer{background:#1e1b4b;color:#c4b5fd;padding:3rem 2rem 1.5rem;margin-top:3rem}
+        body.dark-mode .footer{background:#0a0918;color:#a5b4fc}
+        .footer-inner{max-width:1100px;margin:0 auto}
+        .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+        @media(max-width:768px){.footer-grid{grid-template-columns:1fr 1fr;gap:2rem}}
+        @media(max-width:480px){.footer-grid{grid-template-columns:1fr}}
+        .footer-brand-text{font-size:1.4rem;font-weight:800;color:#e9e5ff;margin-bottom:.75rem;display:block}
+        .footer-brand p{font-size:.9rem;line-height:1.7;max-width:280px;opacity:.8}
+        .social-links{display:flex;gap:.75rem;margin-top:1.25rem}
+        .social-link{width:36px;height:36px;border-radius:.5rem;border:1px solid rgba(139,92,246,.2);display:flex;align-items:center;justify-content:center;color:#c4b5fd;text-decoration:none;font-size:1rem;transition:background .2s,border-color .2s,color .2s}
+        body.dark-mode .social-link{color:#a5b4fc;border-color:rgba(139,92,246,.15)}
+        .social-link:hover{background:var(--primary);border-color:var(--primary);color:#fff}
+        .footer-column h4{color:#e9e5ff;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:1.25rem}
+        .footer-column ul{list-style:none;padding:0}
+        .footer-column ul li{margin-bottom:.75rem}
+        .footer-column ul li a{color:#c4b5fd;text-decoration:none;font-size:.9rem;opacity:.8;transition:opacity .2s,color .2s}
+        body.dark-mode .footer-column ul li a{color:#a5b4fc}
+        .footer-column ul li a:hover{opacity:1;color:#fff}
+        .footer-divider{border:none;border-top:1px solid rgba(139,92,246,.2);margin-bottom:1.5rem}
+        .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+        .footer-bottom p{font-size:.8rem;opacity:.6}
+        .footer-bottom-links{display:flex;gap:1.5rem}
+        .footer-bottom-links a{color:#c4b5fd;text-decoration:none;font-size:.8rem;opacity:.6;transition:opacity .2s}
+        body.dark-mode .footer-bottom-links a{color:#a5b4fc}
+        .footer-bottom-links a:hover{opacity:1}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MediBay</h1>
+        <nav>
+            <button onclick="toggleDarkMode()">🌙 Theme</button>
+            {% if session.get('username') %}
+                <span style="margin-left: 1rem;">Welcome, {{ session.username }}</span>
+                <a href="/admin">Admin Hub</a>
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/signup">Sign In</a>
+                <a href="/admin">Admin Hub</a>
+            {% endif %}
+        </nav>
+    </header>
+
+    <div class="container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="search-section">
+            <h2>Search or Browse Categories</h2>
+            <form method="POST" action="/fp" class="search-form">
+                <input type="text" name="search_query" placeholder="Search by Formula Name or Brand Title...">
+                <button type="submit" class="btn">Search</button>
+            </form>
+            
+            <div class="category-tags">
+                <form method="POST" action="/fp" style="display:inline;"><input type="hidden" name="category_filter" value="Pain Relief"><button type="submit" class="cat-tag">💊 Pain Relief</button></form>
+                <form method="POST" action="/fp" style="display:inline;"><input type="hidden" name="category_filter" value="Antibiotics"><button type="submit" class="cat-tag">🦠 Antibiotics</button></form>
+                <form method="POST" action="/fp" style="display:inline;"><input type="hidden" name="category_filter" value="Antacids"><button type="submit" class="cat-tag">🔥 Antacids</button></form>
+                <form method="POST" action="/fp" style="display:inline;"><input type="hidden" name="category_filter" value="Allergy"><button type="submit" class="cat-tag">🤧 Allergy</button></form>
+                <form method="POST" action="/fp" style="display:inline;"><input type="hidden" name="category_filter" value="Diabetes"><button type="submit" class="cat-tag">🩸 Diabetes</button></form>
+                <form method="POST" action="/fp" style="display:inline;"><input type="hidden" name="category_filter" value="Cardiac"><button type="submit" class="cat-tag">❤️ Cardiac</button></form>
+                <form method="POST" action="/fp" style="display:inline;"><input type="hidden" name="category_filter" value="Vitamins"><button type="submit" class="cat-tag">⚡ Vitamins</button></form>
+            </div>
+        </div>
+
+        {% if medicines is defined and medicines|length > 0 %}
+        <div class="results-grid">
+            {% for med in medicines %}
+            {% set min_price = [med.price_1mg, med.price_apollo, med.price_pharmeasy, med.price_davaindia] | min %}
+            <div class="medicine-card">
+                <h3>{{ med.brand_title }} <span class="cat-badge">{{ med.category }}</span></h3>
+                <p><strong>Formula:</strong> {{ med.formula_name }}</p>
+                
+                <div class="price-comparison">
+                    <div class="price-badge {% if med.price_1mg == min_price %}cheapest{% endif %}">
+                        <div>
+                            <div class="platform-name">1mg</div>
+                            <div class="price-val">₹{{ med.price_1mg }}</div>
+                        </div>
+                        {% if med.price_1mg == min_price %}
+                            <button class="btn btn-buy" onclick="buyItem('{{ med.brand_title }}', '1mg', {{ med.price_1mg }})">Buy Now</button>
+                        {% endif %}
+                    </div>
+                    <div class="price-badge {% if med.price_apollo == min_price %}cheapest{% endif %}">
+                        <div>
+                            <div class="platform-name">Apollo</div>
+                            <div class="price-val">₹{{ med.price_apollo }}</div>
+                        </div>
+                        {% if med.price_apollo == min_price %}
+                            <button class="btn btn-buy" onclick="buyItem('{{ med.brand_title }}', 'Apollo Pharmacy', {{ med.price_apollo }})">Buy Now</button>
+                        {% endif %}
+                    </div>
+                    <div class="price-badge {% if med.price_pharmeasy == min_price %}cheapest{% endif %}">
+                        <div>
+                            <div class="platform-name">PharmEasy</div>
+                            <div class="price-val">₹{{ med.price_pharmeasy }}</div>
+                        </div>
+                        {% if med.price_pharmeasy == min_price %}
+                            <button class="btn btn-buy" onclick="buyItem('{{ med.brand_title }}', 'PharmEasy', {{ med.price_pharmeasy }})">Buy Now</button>
+                        {% endif %}
+                    </div>
+                    <div class="price-badge {% if med.price_davaindia == min_price %}cheapest{% endif %}">
+                        <div>
+                            <div class="platform-name">Dava India</div>
+                            <div class="price-val">₹{{ med.price_davaindia }}</div>
+                        </div>
+                        {% if med.price_davaindia == min_price %}
+                            <button class="btn btn-buy" onclick="buyItem('{{ med.brand_title }}', 'Dava India', {{ med.price_davaindia }})">Buy Now</button>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% elif medicines is defined and medicines|length == 0 and request.method == 'POST' %}
+        <p>No medicines found matching your query or filter.</p>
+        {% else %}
+        <p style="text-align: center; color: #888;">Select a category above or search to view medicines.</p>
+        {% endif %}
+    </div>
+
+    <!-- Feedback Modal -->
+    <button class="fab" onclick="document.getElementById('feedbackModal').style.display='flex'">📝</button>
+    
+    <div id="feedbackModal" class="modal-overlay">
+        <div class="modal">
+            <button class="close-btn" onclick="document.getElementById('feedbackModal').style.display='none'">&times;</button>
+            <h2>Leave Feedback</h2>
+            <form method="POST" action="/fp">
+                <div style="margin-bottom: 1rem;">
+                    <textarea name="suggestion_content" rows="4" placeholder="Your comments or feedback..." required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Submit Feedback</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer"><div class="footer-inner">
+        <div class="footer-grid">
+            <div class="footer-brand"><span class="footer-brand-text">💊 MediBay</span><p>India's smart medicine price comparison platform. Compare across 1mg, Apollo, PharmEasy & Dava India.</p>
+                <div class="social-links"><a href="#" class="social-link" title="Twitter">𝕏</a><a href="#" class="social-link" title="Instagram">📷</a><a href="#" class="social-link" title="LinkedIn">in</a><a href="#" class="social-link" title="GitHub">⌨</a></div>
+            </div>
+            <div class="footer-column"><h4>Product</h4><ul><li><a href="/fp">Compare Prices</a></li><li><a href="/signup">Create Account</a></li><li><a href="/">Home</a></li></ul></div>
+            <div class="footer-column"><h4>Legal</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li><li><a href="/contact">Contact Us</a></li></ul></div>
+            <div class="footer-column"><h4>Resources</h4><ul><li><a href="/">About</a></li><li><a href="/fp">Search Medicines</a></li><li><a href="/admin">Admin Hub</a></li></ul></div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom"><p>&copy; 2026 MediBay. All rights reserved.</p><div class="footer-bottom-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div>
+    </div></footer>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDark);
+        }
+        
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.body.classList.add('dark-mode');
+        }
+
+        window.onclick = function(event) {
+            var modal = document.getElementById('feedbackModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        function buyItem(brand, platform, price) {
+            alert(`Redirecting to secure checkout...\n\nItem: ${brand}\nPlatform: ${platform}\nTotal: ₹${price}`);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBay - Admin Hub</title>
+    <style>
+        :root {
+            --primary: #8b5cf6;
+            --primary-hover: #7c3aed;
+            --bg-color: #f5f3ff;
+            --text-color: #4c1d95;
+            --card-bg: #ffffff;
+            --border-color: #ede9fe;
+        }
+        
+        /* Dark Mode Variables */
+        body.dark-mode {
+            --primary: #a78bfa;
+            --primary-hover: #8b5cf6;
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --card-bg: #1e293b;
+            --border-color: #334155;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            transition: background-color 0.3s, color 0.3s;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { margin: 0; font-size: 1.5rem; }
+        nav a, nav button { color: white; text-decoration: none; margin-left: 1rem; font-weight: 500; background: none; border: none; cursor: pointer; font-size: 1rem;}
+        nav a:hover, nav button:hover { text-decoration: underline; }
+        
+        /* Analytics Dashboard */
+        .analytics-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+        .stat-card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            text-align: center;
+            border-left: 4px solid var(--primary);
+        }
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin: 0.5rem 0;
+        }
+        .stat-label {
+            color: #64748b;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        body.dark-mode .stat-label { color: #94a3b8; }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 1fr 2.5fr;
+            gap: 2rem;
+        }
+        @media (max-width: 900px) {
+            .container, .analytics-container { grid-template-columns: 1fr; }
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+        }
+        .card h2 {
+            margin-top: 0;
+            color: var(--primary);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+        .form-group { margin-bottom: 1rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: 500; font-size: 0.9rem; }
+        input[type="text"], input[type="number"], select {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 0.25rem;
+            box-sizing: border-box;
+            font-size: 0.9rem;
+            background-color: var(--card-bg);
+            color: var(--text-color);
+        }
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.75rem;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            font-weight: 600;
+            width: 100%;
+            transition: background 0.2s;
+        }
+        .btn:hover { background-color: var(--primary-hover); }
+        .btn-small { padding: 0.4rem; font-size: 0.8rem; width: auto; border-radius: 0.25rem;}
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.9rem;}
+        th, td { padding: 0.5rem; text-align: left; border-bottom: 1px solid var(--border-color); }
+        th { background: #faf5ff; color: var(--primary); }
+        body.dark-mode th { background: #0f172a; }
+        .price-form { display: flex; gap: 0.25rem; align-items: center; }
+        .price-input { width: 60px !important; }
+        .platform-label { font-size: 0.8rem; color: #64748b; display: inline-block; width: 40px;}
+        body.dark-mode .platform-label { color: #cbd5e1; }
+        
+        .flash { padding: 1rem; margin-bottom: 1rem; border-radius: 0.5rem; }
+        .flash.success { background: #dcfce7; color: #166534; }
+        .flash.error { background: #fee2e2; color: #991b1b; }
+        body.dark-mode .flash.success { background: #064e3b; color: #34d399; }
+        body.dark-mode .flash.error { background: #7f1d1d; color: #f87171; }
+        
+        .multi-price-inputs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+
+        /* Footer */
+        .footer{background:#1e1b4b;color:#c4b5fd;padding:3rem 2rem 1.5rem;margin-top:3rem}
+        body.dark-mode .footer{background:#0a0918;color:#a5b4fc}
+        .footer-inner{max-width:1100px;margin:0 auto}
+        .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+        @media(max-width:768px){.footer-grid{grid-template-columns:1fr 1fr;gap:2rem}}
+        @media(max-width:480px){.footer-grid{grid-template-columns:1fr}}
+        .footer-brand-text{font-size:1.4rem;font-weight:800;color:#e9e5ff;margin-bottom:.75rem;display:block}
+        .footer-brand p{font-size:.9rem;line-height:1.7;max-width:280px;opacity:.8}
+        .social-links{display:flex;gap:.75rem;margin-top:1.25rem}
+        .social-link{width:36px;height:36px;border-radius:.5rem;border:1px solid rgba(139,92,246,.2);display:flex;align-items:center;justify-content:center;color:#c4b5fd;text-decoration:none;font-size:1rem;transition:background .2s,border-color .2s,color .2s}
+        body.dark-mode .social-link{color:#a5b4fc;border-color:rgba(139,92,246,.15)}
+        .social-link:hover{background:var(--primary);border-color:var(--primary);color:#fff}
+        .footer-column h4{color:#e9e5ff;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:1.25rem}
+        .footer-column ul{list-style:none;padding:0}
+        .footer-column ul li{margin-bottom:.75rem}
+        .footer-column ul li a{color:#c4b5fd;text-decoration:none;font-size:.9rem;opacity:.8;transition:opacity .2s,color .2s}
+        body.dark-mode .footer-column ul li a{color:#a5b4fc}
+        .footer-column ul li a:hover{opacity:1;color:#fff}
+        .footer-divider{border:none;border-top:1px solid rgba(139,92,246,.2);margin-bottom:1.5rem}
+        .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+        .footer-bottom p{font-size:.8rem;opacity:.6}
+        .footer-bottom-links{display:flex;gap:1.5rem}
+        .footer-bottom-links a{color:#c4b5fd;text-decoration:none;font-size:.8rem;opacity:.6;transition:opacity .2s}
+        body.dark-mode .footer-bottom-links a{color:#a5b4fc}
+        .footer-bottom-links a:hover{opacity:1}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MediBay Admin Hub</h1>
+        <nav>
+            <button onclick="toggleDarkMode()">🌙 Theme</button>
+            <a href="/fp">Portal</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </header>
+
+    {% if stats %}
+    <div class="analytics-container">
+        <div class="stat-card">
+            <div class="stat-label">Total Users</div>
+            <div class="stat-value">{{ stats.users }}</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Inventory Size</div>
+            <div class="stat-value">{{ stats.medicines }}</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Feedback Received</div>
+            <div class="stat-value">{{ stats.suggestions }}</div>
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="container" style="display: block; margin-bottom: 2rem;">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <div class="container">
+        <!-- Add Medicine Workspace -->
+        <div class="card" style="height: fit-content;">
+            <h2>Inventory Expansion</h2>
+            <form action="/admin" method="POST">
+                <input type="hidden" name="action" value="add_medicine">
+                <div class="form-group">
+                    <label for="formula_name">Formula Name</label>
+                    <input type="text" id="formula_name" name="formula_name" required>
+                </div>
+                <div class="form-group">
+                    <label for="brand_title">Brand Title</label>
+                    <input type="text" id="brand_title" name="brand_title" required>
+                </div>
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" name="category">
+                        <option value="Pain Relief">Pain Relief</option>
+                        <option value="Antibiotics">Antibiotics</option>
+                        <option value="Antacids">Antacids</option>
+                        <option value="Allergy">Allergy</option>
+                        <option value="Diabetes">Diabetes</option>
+                        <option value="Cardiac">Cardiac</option>
+                        <option value="Vitamins">Vitamins</option>
+                        <option value="General">General</option>
+                    </select>
+                </div>
+                
+                <label>Platform Prices (₹)</label>
+                <div class="multi-price-inputs form-group">
+                    <div>
+                        <label for="price_1mg" class="platform-label">1mg</label>
+                        <input type="number" step="0.01" id="price_1mg" name="price_1mg" required>
+                    </div>
+                    <div>
+                        <label for="price_apollo" class="platform-label">Apollo</label>
+                        <input type="number" step="0.01" id="price_apollo" name="price_apollo" required>
+                    </div>
+                    <div>
+                        <label for="price_pharmeasy" class="platform-label">PharmEasy</label>
+                        <input type="number" step="0.01" id="price_pharmeasy" name="price_pharmeasy" required>
+                    </div>
+                    <div>
+                        <label for="price_davaindia" class="platform-label">Dava India</label>
+                        <input type="number" step="0.01" id="price_davaindia" name="price_davaindia" required>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn">Add to Inventory</button>
+            </form>
+        </div>
+
+        <!-- Inventory List & Cost Correction Workspace -->
+        <div class="card">
+            <h2>Inventory Management</h2>
+            {% if medicines and medicines|length > 0 %}
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Brand / Formula</th>
+                            <th>Platform Cost Correction (₹)</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for med in medicines %}
+                        <tr>
+                            <td>{{ med.id }}</td>
+                            <td>
+                                <strong>{{ med.brand_title }}</strong> 
+                                <span style="font-size: 0.75rem; background: var(--border-color); padding: 2px 6px; border-radius: 4px; margin-left: 5px;">{{ med.category }}</span><br>
+                                <span style="font-size: 0.8rem; color: #666;">{{ med.formula_name }}</span>
+                            </td>
+                            <td colspan="2">
+                                <form action="/admin" method="POST" class="price-form">
+                                    <input type="hidden" name="action" value="update_price">
+                                    <input type="hidden" name="medicine_id" value="{{ med.id }}">
+                                    
+                                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                                        <div>
+                                            <span class="platform-label">1mg</span>
+                                            <input type="number" step="0.01" name="new_price_1mg" class="price-input" value="{{ med.price_1mg }}" required>
+                                        </div>
+                                        <div>
+                                            <span class="platform-label">Apollo</span>
+                                            <input type="number" step="0.01" name="new_price_apollo" class="price-input" value="{{ med.price_apollo }}" required>
+                                        </div>
+                                        <div>
+                                            <span class="platform-label">Pharm</span>
+                                            <input type="number" step="0.01" name="new_price_pharmeasy" class="price-input" value="{{ med.price_pharmeasy }}" required>
+                                        </div>
+                                        <div>
+                                            <span class="platform-label">Dava</span>
+                                            <input type="number" step="0.01" name="new_price_davaindia" class="price-input" value="{{ med.price_davaindia }}" required>
+                                        </div>
+                                        <button type="submit" class="btn btn-small" style="margin-left: 0.5rem; height: 30px; align-self: flex-end;">Update</button>
+                                    </div>
+                                </form>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <p style="text-align: center; color: #888;">No medicines in inventory.</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer"><div class="footer-inner">
+        <div class="footer-grid">
+            <div class="footer-brand"><span class="footer-brand-text">💊 MediBay</span><p>India's smart medicine price comparison platform.</p>
+                <div class="social-links"><a href="#" class="social-link" title="Twitter">𝕏</a><a href="#" class="social-link" title="Instagram">📷</a><a href="#" class="social-link" title="LinkedIn">in</a><a href="#" class="social-link" title="GitHub">⌨</a></div>
+            </div>
+            <div class="footer-column"><h4>Product</h4><ul><li><a href="/fp">Compare Prices</a></li><li><a href="/signup">Create Account</a></li><li><a href="/">Home</a></li></ul></div>
+            <div class="footer-column"><h4>Legal</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li><li><a href="/contact">Contact Us</a></li></ul></div>
+            <div class="footer-column"><h4>Resources</h4><ul><li><a href="/">About</a></li><li><a href="/fp">Search Medicines</a></li><li><a href="/admin">Admin Hub</a></li></ul></div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom"><p>&copy; 2026 MediBay. All rights reserved.</p><div class="footer-bottom-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div>
+    </div></footer>
+    
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDark);
+        }
+        
+        // Load preference
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.body.classList.add('dark-mode');
+        }
+    </script>
+</body>
+</html>
